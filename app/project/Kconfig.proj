@@ -22,7 +22,7 @@ comment "------------Project configuration-----------"
 
 config BLUETOOTH_NAME
     string "Bluetooth device name"
-    default "sifli-pan"
+    default "yellowtwo"
     help
         Specify the Bluetooth device name for the application.
 
@@ -30,7 +30,7 @@ config BT_NAME_MAC_ENABLE
     bool "Append the MAC address to the Bluetooth name"
     default n
     help
-        Append the MAC address to the Bluetooth name, such as "sifli-pan-12:34:56:78:9a:bc".
+        Append the MAC address to the Bluetooth name, such as "yellowtwo-12:34:56:78:9a:bc".
 
 # KWS
 config KWS_ENABLE_DEFAULT
